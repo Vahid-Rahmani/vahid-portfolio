@@ -47,7 +47,7 @@ const Sidebar = () => {
             Vahid Rahmani
           </p>
           <p className="mt-2 text-sm leading-relaxed text-zinc-500">
-            CCNA Certified · AI Automation · Cisco & FortiGate
+            Founder & Technology Builder · KONTORIT · Cloud & AI Systems
           </p>
         </a>
 

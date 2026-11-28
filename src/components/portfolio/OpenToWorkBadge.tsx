@@ -1,6 +1,8 @@
+import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils";
 
 const OpenToWorkBadge = ({ className }: { className?: string }) => {
+  const { t } = useTranslation();
   return (
     <div
       className={cn(
@@ -10,9 +12,9 @@ const OpenToWorkBadge = ({ className }: { className?: string }) => {
     >
       <span className="relative flex h-2 w-2">
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal-400 opacity-60"></span>
-        <span className="relative inline-flex h-2 w-2 rounded-full bg-teal-400"></span>
+        <span className="relative inline-flex h-3 w-3 rounded-full bg-teal-400"></span>
       </span>
-      Open to Work
+      {t("header.founderBadge")}
     </div>
   );
 };

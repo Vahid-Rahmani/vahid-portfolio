@@ -85,14 +85,14 @@ const Header = () => {
         </div>
         <div className="ops-panel rounded-[1.75rem] p-5">
           <div className="flex items-center justify-between border-b border-white/[0.07] pb-4">
-            <span className="font-mono text-xs uppercase tracking-[.16em] text-slate-400">Operator status</span>
+            <span className="font-mono text-xs uppercase tracking-[.16em] text-slate-400">Founder &amp; Builder</span>
             <Activity size={17} className="text-cyan-300" />
           </div>
           <div className="mt-5 space-y-4">
-            <div className="ops-row"><CloudCog size={17} /><span>Azure / Cloud</span><b>ACTIVE</b></div>
-            <div className="ops-row"><Server size={17} /><span>Windows / Hyper-V</span><b>READY</b></div>
-            <div className="ops-row"><Network size={17} /><span>Cisco / EVE-NG</span><b>ACTIVE</b></div>
-            <div className="ops-row"><Shield size={17} /><span>SoftEther / Firewalls</span><b>LEARNING</b></div>
+            <div className="ops-row"><CloudCog size={17} /><span>KONTORIT / IT venture</span><b>BUILDING</b></div>
+            <div className="ops-row"><Server size={17} /><span>Cloud &amp; Infrastructure</span><b>ACTIVE</b></div>
+            <div className="ops-row"><Network size={17} /><span>Autonomous Agent Systems</span><b>PROTOTYPING</b></div>
+            <div className="ops-row"><Shield size={17} /><span>KONTORIT Labs / Robotics</span><b>EXPLORING</b></div>
           </div>
           <div className="mt-5 h-16 overflow-hidden rounded-xl border border-cyan-300/10 bg-black/20 p-3">
             <div className="telemetry-bars">{Array.from({ length: 18 }).map((_, i) => <i key={i} style={{ animationDelay: `${i * -0.11}s` }} />)}</div>

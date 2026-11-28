@@ -26,9 +26,11 @@ export const githubUrls: Record<string, string> = {
   "Zova Product Website": "https://github.com/Vahid-Rahmani/zovasite",
   "Cloud DevOps Hub": "https://github.com/Vahid-Rahmani/cloud-devops-hub",
   "Network to Cloud Sheets": "https://github.com/Vahid-Rahmani/network-to-cloud-sheets",
+  "CI/CD Pipeline Training": "https://github.com/Vahid-Rahmani/CICD-TRAINING",
 };
 
 export const demoUrls: Record<string, string> = {
+  "KONTORIT — Founder-led IT Infrastructure Venture": "https://kontorit.de",
   "Klybit — IT Learning & Cisco Simulator": "https://klybit.vercel.app/",
   "Automated Hybrid Network & Monitoring Dashboard": "/project-images/monitoring.png",
   "Cloud-Connected Hardware & IoT Monitor": "https://cloud-connected-hardware-iot-monitor-ajf9nifbw9ks9mi2clskdr.streamlit.app/",
@@ -39,6 +41,8 @@ export const demoUrls: Record<string, string> = {
 };
 
 export const featuredProjects = [
+  "KONTORIT — Founder-led IT Infrastructure Venture",
+  "Autonomous Multi-Agent Control Plane",
   "Windows Server, Cisco & SoftEther Network Lab",
   "Automated Hybrid Network & Monitoring Dashboard",
   "Cloud-Connected Hardware & IoT Monitor",

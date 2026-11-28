@@ -69,7 +69,7 @@ const resources = {
           location: "Hamburg",
           period: "10.2023 - 03.2026",
           points: [
-            "Coordinated drivers and assignments alongside own delivery work, using digital planning tools and adapting schedules to short-notice changes.",
+            "Coordinated the driver team and daily assignments; updated the store's digital systems and adapted schedules to short-notice changes.",
             "Supported drivers with operational issues and reprioritized work under time pressure.",
           ],
         },
@@ -79,8 +79,8 @@ const resources = {
           location: "Hamburg",
           period: "04.2023 - 09.2023",
           points: [
-            "Planned and coordinated routes and driver assignments; supported drivers during bottlenecks and short-notice changes.",
-            "Worked with digital logistics systems including Cortex and diagnosed technical issues with scanners and tablets.",
+            "Handled dispatcher coordination, including route and driver assignments; supported drivers during bottlenecks and short-notice changes.",
+            "Used Cortex as part of dispatch operations and supported IT-related troubleshooting for scanners and tablets.",
           ],
         },
         {
@@ -574,7 +574,7 @@ const resources = {
           location: "Hamburg",
           period: "10.2023 - 03.2026",
           points: [
-            "Neben eigenen Lieferfahrten Fahrer und Einsätze koordiniert, Lieferaufträge mit digitalen Planungstools organisiert und bei kurzfristigen Änderungen angepasst.",
+            "Das Fahrerteam und die täglichen Einsätze koordiniert, die digitalen Systeme des Betriebs aktualisiert und Zeitpläne bei kurzfristigen Änderungen angepasst.",
             "Fahrer bei operativen Problemen unterstützt und Prioritäten unter Zeitdruck neu geplant.",
           ],
         },
@@ -584,8 +584,8 @@ const resources = {
           location: "Hamburg",
           period: "04.2023 - 09.2023",
           points: [
-            "Lieferrouten und Fahrereinsätze geplant und koordiniert; Fahrer bei Engpässen und kurzfristigen Änderungen unterstützt.",
-            "Mit digitalen Logistiksystemen einschließlich Cortex gearbeitet und technische Störungen an Scannern und Tablets analysiert.",
+            "Disponentenaufgaben übernommen, darunter die Koordination von Routen und Fahrereinsätzen; Fahrer bei Engpässen und kurzfristigen Änderungen unterstützt.",
+            "Cortex im Dispositionsablauf eingesetzt und IT-bezogene Störungen an Scannern und Tablets unterstützt und analysiert.",
           ],
         },
         {
